@@ -16,7 +16,7 @@ def test_print_base_url():
 # Задание 1. Первые GET-тесты
 def test_get_post_returns_200():
     response = requests.get(f"{BASE_URL}/posts/1", timeout=10)
-    assert response.status_code == 200
+    assert response.status_code == 500  # специально сломано (задание 6)
 
 
 def test_get_post_has_expected_fields():
